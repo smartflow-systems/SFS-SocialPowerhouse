@@ -1,7 +1,8 @@
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Sparkles } from "lucide-react";
-import { SiLinkedin, SiX, SiGithub, SiInstagram } from "react-icons/si";
+import { FaLinkedin } from "react-icons/fa";
+import { SiX, SiGithub, SiInstagram } from "react-icons/si";
 import { useState } from "react";
 import { Link } from "wouter";
 import { useToast } from "@/hooks/use-toast";
@@ -41,7 +42,7 @@ export default function Footer() {
             </p>
             <div className="flex gap-3">
               <a href="#" className="w-9 h-9 rounded-lg bg-sfs-gold/10 hover:bg-sfs-gold/20 flex items-center justify-center transition-colors" data-testid="link-social-linkedin">
-                <SiLinkedin className="w-4 h-4 text-sfs-gold" />
+                <FaLinkedin className="w-4 h-4 text-sfs-gold" />
               </a>
               <a href="#" className="w-9 h-9 rounded-lg bg-sfs-gold/10 hover:bg-sfs-gold/20 flex items-center justify-center transition-colors" data-testid="link-social-x">
                 <SiX className="w-4 h-4 text-sfs-gold" />

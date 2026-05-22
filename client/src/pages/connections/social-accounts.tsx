@@ -29,11 +29,11 @@ import {
   SiFacebook, 
   SiInstagram, 
   SiX, 
-  SiLinkedin, 
   SiTiktok, 
   SiYoutube, 
   SiPinterest 
 } from 'react-icons/si';
+import { FaLinkedin } from 'react-icons/fa';
 
 interface SocialAccount {
   id: string;
@@ -48,7 +48,7 @@ const platforms = [
   { id: 'facebook', name: 'Facebook', icon: SiFacebook, color: 'bg-blue-600', textColor: 'text-white' },
   { id: 'instagram', name: 'Instagram', icon: SiInstagram, color: 'bg-gradient-to-br from-purple-600 to-pink-500', textColor: 'text-white' },
   { id: 'twitter', name: 'Twitter/X', icon: SiX, color: 'bg-black dark:bg-white', textColor: 'text-white dark:text-black' },
-  { id: 'linkedin', name: 'LinkedIn', icon: SiLinkedin, color: 'bg-blue-700', textColor: 'text-white' },
+  { id: 'linkedin', name: 'LinkedIn', icon: FaLinkedin, color: 'bg-blue-700', textColor: 'text-white' },
   { id: 'tiktok', name: 'TikTok', icon: SiTiktok, color: 'bg-black', textColor: 'text-white' },
   { id: 'youtube', name: 'YouTube', icon: SiYoutube, color: 'bg-red-600', textColor: 'text-white' },
   { id: 'pinterest', name: 'Pinterest', icon: SiPinterest, color: 'bg-red-700', textColor: 'text-white' },
